@@ -1,0 +1,5 @@
+comparison,corrected,introduced,persistent_error,both_correct,net_additional_errors
+A_to_B,7223,6147,26502,74911,-1076
+A_to_C,6031,7967,27694,73091,1936
+B_to_D,7697,10224,24952,71910,2527
+C_to_D,5664,5179,29997,73943,-485
