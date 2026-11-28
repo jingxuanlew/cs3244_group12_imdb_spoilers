@@ -1,0 +1,7 @@
+comparison,metric,mean_gain_pp,std_gain_pp,improved_folds,total_folds
+Effect of plot concatenation,macro_f1,-0.251756889235335,1.2509717058177103,2,5
+Effect of explicit similarity,macro_f1,0.06859351470099417,0.8780231342175168,3,5
+Similarity beyond plot concatenation,macro_f1,0.11319170884987573,0.39864301310646194,3,5
+Effect of plot concatenation,average_precision,-0.2644105263893126,1.4192550892314593,3,5
+Effect of explicit similarity,average_precision,0.3932056329235156,0.43080210155571375,4,5
+Similarity beyond plot concatenation,average_precision,0.11619878512768689,0.4194535188037967,4,5
