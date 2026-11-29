@@ -331,3 +331,7 @@ source .venv/bin/activate
 ```bash
 python -m pip install -r requirements.txt
 ```
+
+## AI Declaration
+
+AI tools were used for notebook structure, debugging, helper scripts and discussion refinement; all outputs were reviewed by the team, and all reported results come from our own code runs.
